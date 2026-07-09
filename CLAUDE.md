@@ -82,6 +82,10 @@ uv run pyright             # strict types
 
 ## Scope discipline
 
+Canon is **U01–U16**; problem coverage = the **NeetCode 150**, mapped one-home-
+unit-each in [`curriculum/problems/neetcode-150-map.md`](curriculum/problems/neetcode-150-map.md)
+(the C.2 closeout contract). See `openspec/changes/neetcode-150-coverage`.
+
 v1 is DS&A + DP interview readiness, twin-tracked. Web/backend, distributed
 systems, ML/RL, and advanced structures (segment trees, balanced-tree rotations,
 flow, suffix structures) are **explicitly out of v1** — they live as quantified

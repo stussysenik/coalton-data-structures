@@ -8,7 +8,7 @@
 
 meta:
   started: 2026-07-09
-  budget_hours: 150          # learner study hours, not tooling time
+  budget_hours: 164          # learner study hours, not tooling time (150 + neetcode-150-coverage delta)
   hours_logged: 0
 
 # Phase 0 — toolchain + bootcamps. Status: todo | in_progress | done.
@@ -37,6 +37,10 @@ units:
   U12: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
   U13: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
   U14: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  # U15/U16 added by neetcode-150-coverage. U15 prereq U01>=2 (slot after U13);
+  # U16 prereq U01>=2 (Python-only, no coalton twin — level stays null there).
+  U15: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U16: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
 
 # DP catalog. prereq: U14 >= 2; D3-D6 require D1-D2 >= 2.
 dp:
@@ -52,3 +56,4 @@ mocks: []
 # Session history — one line per session.
 log:
   - {date: 2026-07-09, session: 1, did: "Phase 0 toolchain: 0.1 Python + 0.2 Lisp verified green; scaffold + ledger created", hours: 0}
+  - {date: 2026-07-09, session: 2, did: "Applied neetcode-150-coverage: materialized 150-problem map (sums 150), added U15/U16 canon units, extended U12, amended init closeout C.2 + budget 150->164h", hours: 0}

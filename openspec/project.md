@@ -45,7 +45,8 @@ each with an hour estimate. They must not leak into v1 scope.
 
 ```
 curriculum/
-  units/U01-dynamic-array/ … U14-backtracking/
+  problems/neetcode-150-map.md   # coverage contract: all 150 → one home unit
+  units/U01-dynamic-array/ … U16-bit-math/   # canon = U01–U16
     README.md      # theory notes (written during the unit, by the learner)
     dossier.md     # CPython internals dossier
     python/        # implementation + tests

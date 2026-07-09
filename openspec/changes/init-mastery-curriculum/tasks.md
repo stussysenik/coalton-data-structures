@@ -41,11 +41,19 @@ lives in progress.yaml, not here.
 - [ ] U09 Graphs — adjacency list/matrix, BFS/DFS, islands, clone-graph
 - [ ] U10 Topological sort — Kahn + DFS-color (prereq: U09 ≥ 2)
 - [ ] U11 Union-Find — path compression + rank; islands-II, redundant-connection
-- [ ] U12 Dijkstra — heap-based; Bellman-Ford as dossier note
-      (prereq: U05 ≥ 2, U09 ≥ 2)
+- [ ] U12 Shortest paths & spanning — Dijkstra (heap-based) + Bellman-Ford and
+      Prim's MST learner-implemented; Kruskal solved as a U11 union-find re-use
+      rep; Eulerian path (Hierholzer) at problem level, no standalone build gate
+      (prereq: U05 ≥ 2, U09 ≥ 2). See neetcode-150-coverage.
 - [ ] U13 Sorting, binary search & intervals — merge/quick from scratch,
       bisect patterns, merge-intervals, sweep line
 - [ ] U14 Backtracking — subsets, permutations, N-queens; the DP on-ramp
+- [ ] U15 Greedy — Kadane, jump games, interval greedy; exchange-argument
+      proofs. Light Coalton twin (folds + proof.md carries the exchange
+      arguments). Prereq: U01 ≥ 2; slot after U13. Added by neetcode-150-coverage.
+- [ ] U16 Bit manipulation & math patterns — bit tricks + matrix/number
+      manipulation; Python-only (no twin); dossier on CPython arbitrary-
+      precision ints. Prereq: U01 ≥ 2. Added by neetcode-150-coverage.
 
 ## DP catalog (prereq: U14 ≥ 2; twins = recurrence-as-pure-function + fold)
 
@@ -59,7 +67,9 @@ lives in progress.yaml, not here.
 ## Closeout
 
 - [ ] C.1 All units/modules ≥ level 3 in progress.yaml [gate]
-- [ ] C.2 Problem log audit: ≥ 120 distinct, each cold-re-solved ≥ 1×
+- [ ] C.2 Problem log audit: all 150 problems in
+      `curriculum/problems/neetcode-150-map.md` solved, each cold-re-solved ≥ 1×
+      (every Solved + Re-solved box ticked)
 - [ ] C.3 Mock interview #1 (4 problems / 35 min each) — logged in ledger
 - [ ] C.4 Mock interview #2 — ≥ 3/4 across both mocks or schedule remediation
 - [ ] C.5 Archive this change per OpenSpec convention; open follow-up
