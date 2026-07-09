@@ -1,0 +1,22 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.pyright/
+
+# Common Lisp
+*.fasl
+*.abcl
+*.lx64fsl
+system-index.txt
+
+# Editors
+.idea/
+*~
+.#*
+\#*\#
+
+# OS
+.DS_Store

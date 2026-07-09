@@ -1,0 +1,60 @@
+---
+title: Two languages, one structure
+description: Python teaches how the machine does it; Coalton teaches why it is correct. The twin defeats autopilot.
+navigation:
+  title: Two languages, one structure
+---
+
+# Two languages, one structure
+
+Every canon structure is built twice, in two languages chosen for opposite
+lessons. This doubles the cost per unit — accepted deliberately, with eyes open.
+
+## Python teaches the machine
+
+Python is the interview language: what the learner types at the whiteboard, at
+speed. Its track is **mutable, index-based, and nothing-hidden**:
+
+- Structures implement their **full dunder protocol by hand** — `__getitem__`,
+  `__iter__`, `__len__`, `__contains__`, `__eq__`, `__hash__`, `__repr__`. No
+  inheriting from `list`/`dict`, no dataclass shortcut where writing the dunder
+  teaches more.
+- Each unit ships a **CPython internals dossier**: memory layout, growth/rehash
+  policy and its amortization argument, the actual implementation notes (dict
+  open addressing + perturbation, list over-allocation, deque's 64-slot block
+  ring), and one "tiny difference that matters."
+
+The goal is to know the machine well enough that the code is a memory of how it
+works, not a spell copied from somewhere.
+
+## Coalton teaches the algebra
+
+Coalton is a statically-typed Lisp the learner has **never seen**. That is the
+entire point. Its track is **immutable, persistent, with invariants carried in
+the type**, and its job is **mastery instrumentation** — desirable difficulty:
+
+- Pattern-pasting is impossible in an unfamiliar language whose type system
+  rejects hand-waving. The second derivation of each structure becomes
+  *encoding into memory* rather than *transcription*.
+- The twin is the **honest persistent counterpart**, never an emulated port of
+  mutation. A dynamic array's twin is a cons list with structural sharing plus
+  an amortization essay; a hashmap's twin is a persistent association tree; a
+  binary heap's twin is a leftist or pairing heap. The full map is in
+  [`design.md`](../../openspec/changes/init-mastery-curriculum/design.md).
+- Where mutation does not map, the learner writes **`proof.md`**: state the
+  invariant, argue each operation preserves it, and say explicitly what the type
+  system enforces versus what remains a human obligation.
+
+## Why two, not one
+
+Python teaches **how** the machine does it. Coalton teaches **why** it is
+correct. Building the same structure from two directions — imperative mutation
+and persistent algebra — forces the learner past surface familiarity into the
+shape underneath. The friction is the feature.
+
+## The escape hatch
+
+If the budget slips, Coalton twins are cut from the **latest** units first
+(U12–U14). Reviews and problem reps are never cut. The Python track and the
+mastery loop are inviolable; the Coalton twin is the first thing overboard, and
+only from the top of the stack.

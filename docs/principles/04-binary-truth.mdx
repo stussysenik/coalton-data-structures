@@ -1,0 +1,53 @@
+---
+title: Binary truth
+description: No mastery is self-reported. Green tests in the terminal, or it did not happen.
+navigation:
+  title: Binary truth
+---
+
+# Binary truth
+
+Mastery in this repo is a **binary, terminal-verified fact** — never a feeling,
+an estimate, or a self-report.
+
+> No gate is passed without green tests, run in the terminal, seen with your own
+> eyes. "I'm pretty sure I've got heaps" is not a level-up.
+
+## The rule
+
+- A unit level-up requires a **green `pytest` run** (Python track) and a
+  **green `fiasco` run** (Coalton track), verified in the terminal at the moment
+  of the claim — not remembered from an earlier session.
+- Tests are written **first, and they fail first.** A gate is the transition from
+  a red run to a green run on the learner's own implementation. If there was
+  never a red run, there is nothing to trust the green run against.
+- A timed gate (level 3+) requires the clock, too: from an empty buffer, within
+  the unit's time budget, tests green. Overtime with green tests is a miss, not
+  a pass.
+
+## Why binary
+
+Confidence is a terrible proxy for recall — it peaks right after reading, the
+exact moment recall is weakest. If gates keyed off felt-confidence, the ledger
+would fill with false level-4s and the whole spaced-review schedule would drift
+off the truth. A binary, external signal (the test runner's exit code) is the
+only thing that keeps [`progress.yaml`](../../progress.yaml) honest, and the
+ledger's honesty is what makes the reviews land at the right time.
+
+## What it looks like in practice
+
+- **Bug or regression:** reproduce it with a failing test first (exit non-zero),
+  make the smallest fix, then re-run the *same* test green (exit zero). No fix is
+  claimed on inspection alone.
+- **Review that fails:** the learner could not re-derive it green in time. That
+  is data, not shame — demote one level, reschedule for tomorrow, move on.
+- **The tooling is the ground truth.** `uv run pytest` and
+  `./scripts/coalton-test.sh` decide gates. The editor REPL is for exploration;
+  it does not certify anything.
+
+## The discipline
+
+Never mark a gate passed without the green run in front of you. Not "it should
+pass." Not "it passed last week." Run it. The one-line cost of running the suite
+is the price of a ledger you can trust — and a ledger you can trust is the whole
+game.

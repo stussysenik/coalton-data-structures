@@ -1,0 +1,54 @@
+# Mastery ledger — read at the TOP of every session (see openspec/AGENTS.md).
+# All dates absolute YYYY-MM-DD. Levels / gates / intervals are defined once in
+# openspec/AGENTS.md and NOT duplicated here.
+#
+# level: null  = not started (prerequisites may still be pending)
+# level: 0..4  = per the mastery table in AGENTS.md
+# next_due: null while a track is unstarted; set to today+interval on level-up.
+
+meta:
+  started: 2026-07-09
+  budget_hours: 150          # learner study hours, not tooling time
+  hours_logged: 0
+
+# Phase 0 — toolchain + bootcamps. Status: todo | in_progress | done.
+phase0:
+  "0.1_python_workspace": done         # uv + pytest/hypothesis/ruff/pyright green
+  "0.2_lisp_toolchain":   done         # SBCL + Quicklisp + Coalton + fiasco green
+  "0.3_editor_repl":      in_progress  # headless REPL verified; editor pick + eval is the learner's
+  "0.4_coalton_tutorial": in_progress  # [gate] explain-back
+  "0.5_python_bootcamp":  todo         # 10 micro-drills
+  "0.6_warmup_stack":     todo         # [gate] Stack, Python + Coalton
+  "0.7_ledger":           done         # this file
+
+# Canon units. prereqs (in tasks.md/design.md) enforced before a unit starts.
+units:
+  U01: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U02: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U03: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U04: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U05: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U06: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U07: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U08: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U09: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U10: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U11: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U12: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U13: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  U14: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+
+# DP catalog. prereq: U14 >= 2; D3-D6 require D1-D2 >= 2.
+dp:
+  D1: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  D2: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  D3: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  D4: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  D5: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+  D6: {python: {level: null, last_reviewed: null, next_due: null}, coalton: {level: null, last_reviewed: null, next_due: null}, problems_solved: 0, problems_resolved: 0}
+
+mocks: []
+
+# Session history — one line per session.
+log:
+  - {date: 2026-07-09, session: 1, did: "Phase 0 toolchain: 0.1 Python + 0.2 Lisp verified green; scaffold + ledger created", hours: 0}

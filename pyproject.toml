@@ -1,0 +1,37 @@
+[project]
+name = "coalton-data-structures"
+version = "0.0.0"
+description = "Twin-track DS&A mastery curriculum — Python track"
+requires-python = ">=3.12"
+dependencies = []
+
+# This repo is a curriculum, not a distributable package: uv manages the
+# environment and dev tooling only, it does not build/install project code.
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "hypothesis>=6",
+    "ruff>=0.6",
+    "pyright>=1.1.380",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["curriculum"]
+python_files = ["test_*.py"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+# Explicit, verbose, re-derivable code is the goal; keep the net wide but sane.
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pyright]
+include = ["curriculum"]
+typeCheckingMode = "strict"
+pythonVersion = "3.12"

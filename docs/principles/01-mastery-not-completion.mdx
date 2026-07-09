@@ -1,0 +1,54 @@
+---
+title: Mastery, not completion
+description: The success metric is re-derivation from an empty buffer, timed, weeks later — not units checked off.
+navigation:
+  title: Mastery, not completion
+---
+
+# Mastery, not completion
+
+## The metric
+
+> The learner can re-derive every canon structure from an empty buffer, timed,
+> weeks after last touching it, and explain the invariants back.
+
+That single sentence is the acceptance test for the whole project. Not "read
+about heaps." Not "solved 120 problems once." **Re-derivation, cold, under
+time.** A finished-looking repo where the learner cannot rebuild a hashmap from
+scratch is a failed repo.
+
+## Recognition is not recall
+
+Solutions databases decay because they train recognition — "I've seen this
+before" — which collapses under interview pressure the moment the problem is
+dressed differently. Recall is the skill that transfers: reconstructing the
+structure and the argument for why it is correct, from nothing.
+
+So the curriculum is **gated and spaced**, not linear-and-done:
+
+- A unit is not "done" — it sits at a **mastery level 0–4**, per track
+  (Python and Coalton independently). Levels are defined once in
+  [`openspec/AGENTS.md`](../../openspec/AGENTS.md).
+- Level rises only through **progressively colder reps**: introduced → built
+  with guidance → rebuilt solo → timed re-derivation → durable (repeated after a
+  ≥14-day gap, with oral explain-back).
+- **Spaced review is scheduled, not optional.** On reaching a level,
+  `next_due = today + interval` (3d → 7d → 14d → 30d). A failed review demotes
+  one level and reschedules for tomorrow. Forgetting is expected and priced in.
+
+## The ledger is the curriculum
+
+[`progress.yaml`](../../progress.yaml) is not a status dashboard bolted on the
+side — it *is* the schedule. Read it at the top of every session; due reviews
+run **before** any new material. There is deliberately no scheduler app and no
+dashboard: the tutoring session is the scheduler. Building tooling to track the
+work instead of doing the work is a named procrastination trap.
+
+## What this rules out
+
+- Marking a unit complete because the code looks good. Looks-good ≠ can-rebuild.
+- Racing ahead to new units while old ones fall past `next_due`.
+- Optimizing for coverage (all 20 modules touched) over depth (each re-derivable).
+
+When forced to choose, **depth wins**. A completed review beats a started new
+concept every time.
